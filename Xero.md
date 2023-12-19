@@ -1,4 +1,4 @@
-go to the https://developer.xero.com/app/manage
+go to the [https://developer.xero.com/app/manage](https://developer.xero.com/app/manage)
 Create a new app 
 fill the application name and redirect URL (https://api.appmixer.com/auth/xero/callback)
 ![image](https://github.com/clientIO/appmixer-connectors/assets/927250/7b2c7c77-237d-482b-b13e-0efdddd52a15)
